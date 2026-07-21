@@ -320,12 +320,6 @@ npm run start
 
 ---
 
-# 📸 Screenshots
-
-_Add your application screenshots here._
-
----
-
 # 👨‍💻 Developed By
 
 **Ragib Nehal Mahi**
