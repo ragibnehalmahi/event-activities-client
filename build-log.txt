@@ -1,0 +1,18 @@
+
+> event-activities-client@0.1.0 build
+> next build
+
+▲ Next.js 16.2.10 (Turbopack)
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 1938ms
+  Running TypeScript ...
+Failed to type check.
+
+./app/lib/auth-utils.ts:1:49
+Type error: Cannot find name 'div'.
+
+[31m[1m>[0m [90m1 |[0m [36mexport[0m [36mdefault[0m [36mfunction[0m [33mPlaceholder[0m() { [36mreturn[0m <div>[33mPlaceholder[0m components</div>; }
+  [90m  |[0m                                                 [31m[1m^[0m
+  [90m2 |[0m
+Next.js build worker exited with code: 1 and signal: null
